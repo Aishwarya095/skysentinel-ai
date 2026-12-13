@@ -1,6 +1,6 @@
 # Dataset card
 
-**No third-party raw footage is included in this project archive.** The built-in demo is scripted data.
+**Included sample clip:** `data/raw/meva_stationary_G339.avi` (~10.3 MiB, MEVA stationary G339 outdoor clip, CC BY 4.0) is included for reproducible fixed-camera testing. Large UAV files (`data/airlock/` and `meva_test_drone.mp4`) are excluded from the repository; the built-in demo uses scripted data.
 
 ## AirLock+ WACV 2026 UAV subset (`DJI_1005`, local `data/airlock/`)
 - Source: https://huggingface.co/datasets/zhiyundeng/AirLock-WACV2026 (project: https://airlock-wacv2026.github.io/)

@@ -56,4 +56,4 @@ The current source has been regression-tested locally. A new Streamlit Community
 
 ## License and attribution
 
-Project code is licensed under AGPL-3.0; see [LICENSE](LICENSE). Dataset metadata, AirLock+ (`CC BY 4.0`) and MEVA (`CC BY 4.0`) attributions, and basemap licensing notes are documented in [docs/DATASET.md](docs/DATASET.md). Raw datasets are not bundled in the source package.
+Project code is licensed under AGPL-3.0; see [LICENSE](LICENSE). Dataset metadata, AirLock+ (`CC BY 4.0`) and MEVA (`CC BY 4.0`) attributions, and basemap licensing notes are documented in [docs/DATASET.md](docs/DATASET.md). A small CC BY 4.0 sample clip (`data/raw/meva_stationary_G339.avi`) is included for fixed-camera verification; large UAV datasets remain excluded.

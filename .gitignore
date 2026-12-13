@@ -6,6 +6,7 @@ venv/
 .env
 data/raw/*
 !data/raw/.gitkeep
+!data/raw/meva_stationary_G339.avi
 data/processed/*
 !data/processed/.gitkeep
 data/airlock/*

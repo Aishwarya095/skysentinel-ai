@@ -54,7 +54,7 @@ Composite foreign keys stop evidence from one run attaching to another.
 The demo scenario is scripted and labelled as such. Telemetry is simulated. Zone rules assume a hovering camera.
 GPS is never applied to objects. Night is decided by a simulated clock. MEVA is the chosen real-video test
 dataset (CC BY 4.0), used for pretrained YOLOv8n + ByteTrack inference, frame indexing, and camera-motion
-handling. No raw video is included in the project archive.
+handling. A small stationary MEVA outdoor clip (`data/raw/meva_stationary_G339.avi`, CC BY 4.0) is included in the repository for fixed-camera testing, while large UAV datasets (`data/airlock/` and `meva_test_drone.mp4`) remain local-only outside Git.
 
 # 8. Testing
 The automated test suite (**60 passed, 0 failed, 0 skipped**) verifies threshold boundaries, frame-rate
