@@ -1,0 +1,22 @@
+video:
+  sample_fps: 5            # frames per second sent to the detector
+  max_seconds: 90          # cap for uploads
+  max_camera_shift: 0.01   # fraction of width; above this, zone rules pause
+detector:
+  weights: yolov8n.pt
+  confidence: 0.3
+  imgsz: 960
+tracking:
+  gap_tolerance_s: 3.0
+telemetry:
+  method: nearest          # nearest | interpolate
+  tolerance_ms: 600        # chosen from scripts/evaluate.py; check the sync report of each run
+  offset_ms: 0             # telemetry clock minus video clock
+  rate_hz: 1.0
+  jitter_ms: 60
+  dropout: 0.02
+  seed: 7
+timezone: "+05:30"
+vlm:
+  model: gemini-3.5-flash-lite
+  max_keyframes: 6

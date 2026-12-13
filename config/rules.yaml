@@ -1,0 +1,7 @@
+version: "1.0"
+night: {start: "22:00", end: "06:00"}
+loitering: {seconds: 30, max_gap_s: 3, min_observed_ratio: 0.6}
+restricted_vehicle: {seconds: 2, max_gap_s: 3}
+line_crossing: {confirm_s: 1}
+repeat_visit: {min_gap_s: 60}
+night_presence: {seconds: 3, max_gap_s: 3}

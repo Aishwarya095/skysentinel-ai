@@ -1,0 +1,8 @@
+# Image coordinates from 0 to 1 (x right, y down). Redraw these for every camera view.
+zones:
+  - {name: main gate, type: gate, points: [[0.05, 0.55], [0.40, 0.55], [0.40, 0.98], [0.05, 0.98]]}
+  - {name: restricted bay, type: restricted, points: [[0.68, 0.10], [0.97, 0.10], [0.97, 0.45], [0.68, 0.45]]}
+  - {name: property, type: protected, points: [[0.02, 0.05], [0.98, 0.05], [0.98, 0.98], [0.02, 0.98]]}
+gate_line:
+  points: [[0.45, 0.50], [0.45, 1.00]]
+  inside_side: 1       # which side of the line is inside the property (+1 is the right-hand part here)

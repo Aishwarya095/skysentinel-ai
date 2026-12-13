@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit==1.68.0
+ultralytics==8.4.235
+opencv-python
+lap>=0.5.12
+numpy
+pandas
+plotly
+pyyaml
+requests
+pytest
